@@ -1,0 +1,12 @@
+{
+  "name": "sync-canary-direct",
+  "owner": { "name": "Asif Rezai" },
+  "metadata": { "description": "Test marketplace: the sync canary plugin, in this repo." },
+  "plugins": [
+    {
+      "name": "sync-canary",
+      "description": "Test plugin that says which version is installed.",
+      "source": "plugins/cursor/sync-canary"
+    }
+  ]
+}

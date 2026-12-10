@@ -1,0 +1,8 @@
+{
+  "name": "sync-canary",
+  "displayName": "Sync Canary",
+  "version": "1.0.0",
+  "description": "Canary v1. Test plugin that says which version is installed.",
+  "author": { "name": "Asif Rezai" },
+  "license": "MIT"
+}
